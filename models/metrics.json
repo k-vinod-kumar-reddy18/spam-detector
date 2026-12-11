@@ -1,0 +1,68 @@
+{
+  "best_model": "Linear SVM",
+  "dataset": {
+    "raw_rows": 5572,
+    "clean_rows": 5169,
+    "ham": 4516,
+    "spam": 653,
+    "train_size": 4135,
+    "test_size": 1034,
+    "tfidf_features": 5121
+  },
+  "models": [
+    {
+      "model": "Naive Bayes",
+      "accuracy": 0.9671179883945842,
+      "precision": 0.98989898989899,
+      "recall": 0.7480916030534351,
+      "f1": 0.8521739130434782,
+      "confusion_matrix": [
+        [
+          902,
+          1
+        ],
+        [
+          33,
+          98
+        ]
+      ],
+      "supports_probability": true
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.9535783365570599,
+      "precision": 0.9882352941176471,
+      "recall": 0.6412213740458015,
+      "f1": 0.7777777777777778,
+      "confusion_matrix": [
+        [
+          902,
+          1
+        ],
+        [
+          47,
+          84
+        ]
+      ],
+      "supports_probability": true
+    },
+    {
+      "model": "Linear SVM",
+      "accuracy": 0.9835589941972921,
+      "precision": 0.9830508474576272,
+      "recall": 0.8854961832061069,
+      "f1": 0.9317269076305221,
+      "confusion_matrix": [
+        [
+          901,
+          2
+        ],
+        [
+          15,
+          116
+        ]
+      ],
+      "supports_probability": false
+    }
+  ]
+}
